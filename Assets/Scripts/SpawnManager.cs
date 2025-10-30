@@ -26,8 +26,11 @@ public class SpawnManager : MonoBehaviour
         Vector3 randomPos = new Vector3(spawnPosX, 0, spawnPosZ);
         return randomPos;
     }
-    private void OnTriggerEnter()
+    private void OnTriggerEnter(Collider other)
     {
-        
+        if (other.CompareTag("Powerup"))
+        {
+            
+        }
     }
 }
