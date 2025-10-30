@@ -21,7 +21,7 @@ public class SpawnManager : MonoBehaviour
     {
 
     }
-    private void Vector3 GenerateSpawnPosition()
+    private Vector3 GenerateSpawnPosition()
     {
         
     }
