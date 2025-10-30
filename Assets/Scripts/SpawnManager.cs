@@ -31,7 +31,8 @@ public class SpawnManager : MonoBehaviour
     {
         if (other.CompareTag("Powerup"))
         {
-            
+            hasPowerup = true;
+            Destroy(other.gameObject);
         }
     }
 }
