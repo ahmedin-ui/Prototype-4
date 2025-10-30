@@ -8,6 +8,7 @@ public class PlayerController : MonoBehaviour
     private Rigidbody playerRb;
     private GameObject focalPoint;
     public bool hasPowerup = false;
+    private float powerupStrength = 15.0f;
     // Start is called before the first frame update
     void Start()
     {
@@ -37,3 +38,4 @@ public class PlayerController : MonoBehaviour
         }
     }
 }
+
