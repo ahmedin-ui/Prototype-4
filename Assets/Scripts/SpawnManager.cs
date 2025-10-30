@@ -19,6 +19,10 @@ public class SpawnManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
+    }
+    private void Vector3 GenerateSpawnPosition()
+    {
         
     }
 }
