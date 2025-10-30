@@ -19,6 +19,6 @@ public class Enemy : MonoBehaviour
     void Update()
     {
         Vector3 lookDirection = (player.transform.position - transform.position).normalized;
-        enemyRb.AddForce( * speed);
+        enemyRb.AddForce(lookDirection* speed);
     }
 }
